@@ -2,8 +2,6 @@
 
     Written by Frank Schroeder
 
-    Written by Frank Schroeder
-
 We all know, people love to use applications. The more, the better. They understand them all intuitively and know immediately how to navigate. They discover all the different use cases and options that complex applications offer to make the user more efficient and productive. Yes I´m kidding 🙂
 
 To bring reality closer to the “dream” above, Tooltips are a weapon for UX Designers and developers to make their applications better and improve their usability.
