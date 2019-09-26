@@ -14,7 +14,7 @@ If you’ve never heard of Newired, here is a quick definition of what we do. We
 
 If you’ve never heard of this kind of solution, please check the video below for more explanation.
 
-Check this video: [https://www.youtube.com/watch?v=oTDauxHMjK0](Newired in 3 minutes)
+Check this video: [Newired in 3 minutes](https://www.youtube.com/watch?v=oTDauxHMjK0)
 
 Digital Adoption Solutions help users AND keep them in-app, and can be a perfect means for the automation of onboarding and training. And there are many other features that make it the perfect training method for new hires and more experienced employees alike. Let’s go through them.
 
