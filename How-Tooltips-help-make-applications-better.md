@@ -5,7 +5,8 @@
 We all know, people love to use applications. The more, the better. They understand them all intuitively and know immediately how to navigate. They discover all the different use cases and options that complex applications offer to make the user more efficient and productive. Yes I´m kidding 🙂
 
 To bring reality closer to the “dream” above, Tooltips are a weapon for UX Designers and developers to make their applications better and improve their usability.
-What is a tooltip?
+
+## What is a tooltip?
 
 The tooltip or infotip or a hint is a common graphical user interface element. It is used in conjunction with a cursor, usually a pointer. (Wikipedia: https://en.wikipedia.org/wiki/Tooltip)
 
@@ -14,7 +15,8 @@ Google’s Material Design guidelines goes a bit deeper:
 A tooltip is displayed upon tapping and holding a screen element or component (on mobile) or hovering over it (desktop). Tooltips provide text labels that help explain the function of a button or other user interface actions.
 
 Tooltips display informative text when users hover over, focus on, or tap an element Flutter. (https://material.io/search.html?q=Tooltips)
-Why are Tooltips important?
+
+## Why are Tooltips important?
 
 Tooltips are important for UX designers to guide users through the useful and important features to ensure they get the most out of the applications they use.
 
