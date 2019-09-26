@@ -6,7 +6,7 @@ We all know, people love to use applications. The more, the better. They underst
 
 To bring reality closer to the “dream” above, Tooltips are a weapon for UX Designers and developers to make their applications better and improve their usability.
 
-## What is a tooltip?
+# What is a tooltip?
 
 The tooltip or infotip or a hint is a common graphical user interface element. It is used in conjunction with a cursor, usually a pointer. (Wikipedia: https://en.wikipedia.org/wiki/Tooltip)
 
