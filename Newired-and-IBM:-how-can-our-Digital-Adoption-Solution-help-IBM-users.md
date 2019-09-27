@@ -45,7 +45,7 @@ But this isn’t an efficient solution: memorizing a process requires time and t
 A valid alternative to completely avoid this issue is guidance software, as Newired: Newired helps the user through processes, reducing every process to a **one interaction process** which is linear and more easy to remember; also, when the user forgets how to proceed, Newired will be ready to help: in place and when it’s needed. 
 
 ![](https://lh3.googleusercontent.com/q6kcA_UElv67S863AAx0pPhX2HhT4w2u1obp-V-UYnm18zhEnk00D2UzzUZLjJdIZ1Ya7Cwau-Yfb68etVqQgF2i6xRLOFV6hmD4RWZHZ8Mo4rl-CJjBYDKWTAFUKKpszp-l612D)
-This fix a lot of problems with all business software: keywords and processes are no longer important to remember and the tutoring is done by a software, the clue bonus that Newired achieves, enhancing any kind of professional software are: 
+This fixes a lot of problems with all business software: keywords and processes are no longer important to remember and the tutoring is done by a software, the clue bonus that Newired achieves, enhancing any kind of professional software are: 
 * **Processes are easier**: adding only a possible interaction with a possible route we avoid the user to get lost, enhancing their experience, making it less frustrating.
-* **Faster tutoring**: Resources won’t need anymore people that explain how to use a software, it’s all pre settled, this avoid misunderstanding and create an environment in which anyone learn at its velocity.
+* **Faster tutoring**: Resources won’t need any more people that explain how to use a software, it’s all pre settled, this avoid misunderstanding and create an environment in which anyone learns at its velocity.
 * **Low effort**: With Newired your resources will consume less time when using ALMs during processes boosting the ROI of the ALM.
