@@ -1,4 +1,4 @@
-![Problems with digital adoption tools and how to solve them](https://www.newired.com/wp-content/uploads/2019/09/supportnewired.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/supportnewired.png)
 
 _Written by Andrea Folino and Natalia Kawana_
 
@@ -10,7 +10,7 @@ This overlay can help companies and users in many scenarios. Among them, in the 
 
 It sounds very promising so far. But all that glitters is not gold. DAS/DAPs also have some shortcomings, just like anything. In this article, we’ll try to openly and honestly discuss their most notable shortcomings and if/how we can address them.
 
-![All that glitters is not gold](https://lh4.googleusercontent.com/dqR4iBtMgbJ1px4L1EDj9SQNKMRnd74ZDXFTKKXBaAt7cAmNjob0uLuQl-yAHwuWk_4-0e42YkjZf1L2CWmb_t16zolaNXkw0yDnEh_py-SxcjpWNAjfQMvAvU_DjaUzQWx71j1x)
+![](https://lh4.googleusercontent.com/dqR4iBtMgbJ1px4L1EDj9SQNKMRnd74ZDXFTKKXBaAt7cAmNjob0uLuQl-yAHwuWk_4-0e42YkjZf1L2CWmb_t16zolaNXkw0yDnEh_py-SxcjpWNAjfQMvAvU_DjaUzQWx71j1x)
 
 All that glitters is not gold 😉
 
@@ -34,7 +34,7 @@ This is a contradiction with the philosophy behind a DAP, which is a system crea
 
 Unfortunately, this step cannot be skipped yet, at least until most people are acquainted with DAS/DAP. What can be done is to make this process as simple and intuitive as possible (_aka user friendly_). By for example, by turning the platform into something self-explanatory, very easy to use. This is what we aim to do at every release at Newired, so we constantly improve our solution and deliver ever more robust and intuitive products. 
 
-![Onboarding](https://lh3.googleusercontent.com/Jf92017q6lGIvKAs_zI0Zhr7PqjttXeAA3eCn76YkJQQLZ5FXylnIxCtKD8C9_hWMhUucw8CwJo5tuG2ItKePqm2eM6RVcyIqjviWx-YjjURNQB4LxL7Rel4fHxWHX1QavaCKtAK)
+![](https://lh3.googleusercontent.com/Jf92017q6lGIvKAs_zI0Zhr7PqjttXeAA3eCn76YkJQQLZ5FXylnIxCtKD8C9_hWMhUucw8CwJo5tuG2ItKePqm2eM6RVcyIqjviWx-YjjURNQB4LxL7Rel4fHxWHX1QavaCKtAK)
 
 # Trusting a third-party product
 
