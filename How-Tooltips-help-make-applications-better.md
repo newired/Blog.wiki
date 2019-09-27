@@ -1,4 +1,4 @@
-![tooltips](https://www.newired.com/wp-content/uploads/2019/09/tooltips.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/tooltips.png)
 
 _Written by Frank Schroeder_
 
@@ -34,37 +34,37 @@ To efficiently guide the user through applications, a good UX designer should co
 
 Add clear and short additional information – no long explanations
 
-![clear and short](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.03.14-1024x727.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.03.14-1024x727.png)
 
 ## 2. Place
 
 Show the tooltip in a free area – don´t overwrite UI content and text
 
-![place](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.09-1024x450.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.09-1024x450.png)
 
 ## 3. Value
 
 Add additional value to the UI-topic – don’t provide redundant information
 
-![value](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.24-1024x568.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.24-1024x568.png)
 
 ## 4. Focus
 
 Provide information and tooltips for onboarding step-by-step focusing on one topic – Don’t show multiple tooltips at the same time.
 
-![focus](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.36-1024x568.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.36-1024x568.png)
 
 ## 5. Specific
 
 When you have several action options, use arrows and relate the tooltip to the specific action – don’t show tooltips with clear mapping.
 
-![specific](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.47-1024x472.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.47-1024x472.png)
 
 ## 6. Consistent
 
 Use a consistent style, so your tooltips can be recognized fast and easily by the users.
 
-![consistent](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.59-1024x536.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/Screenshot-2019-09-16-at-16.02.59-1024x536.png)
 
 # Conclusion
 
