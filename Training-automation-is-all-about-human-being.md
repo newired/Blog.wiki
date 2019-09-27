@@ -1,4 +1,4 @@
-![training automation is all about human being](https://www.newired.com/wp-content/uploads/2019/09/training-automation-1198x630.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/training-automation-1198x630.png)
 
 _Written by Andrea Folino_
 
@@ -6,7 +6,7 @@ Finding the best method for training new employees is crucial for a company. Eve
 
 But it is not necessarily people’s fault; it may be the company’s training method or policies which are rather ineffective. 
 
-![teaching](https://lh4.googleusercontent.com/yh5FT4arrKdmoM9EWAuvPwBBerc2CKdOQfJBLhM213mXoVm6Hl9bw-t7GyX6TTo7zYVMNfRVZKKq_Tx6OOA5QebIdbutGJuxbsH9rJm5FYv2nG3M7aWbzuRZceF_LP-T--h2xChC)
+![](https://lh4.googleusercontent.com/yh5FT4arrKdmoM9EWAuvPwBBerc2CKdOQfJBLhM213mXoVm6Hl9bw-t7GyX6TTo7zYVMNfRVZKKq_Tx6OOA5QebIdbutGJuxbsH9rJm5FYv2nG3M7aWbzuRZceF_LP-T--h2xChC)
 
 Well, in this article we will introduce you to **training automation**, one of Newired’s use cases which allows a company to quickly train employees.
 
@@ -26,7 +26,7 @@ Digital Adoption Solutions help users AND keep them in-app, and can be a perfect
 * **Constant support**: constantly update your training system with new features’ explanation and errors’ fix.
 * **Gamification**: people need to feel satisfied and know they are doing well. Having many small steps to reach will allow users to have a sense of accomplishment more often than just at the end of the program. Consequently, they will more easily keep learning without getting discouraged. 
 
-![newired launcher](https://lh6.googleusercontent.com/fekJQ0kNGU3V8OJ0mk21e_bJR9y_gkt2Qqd1fo-qOlZcG9mibSxt2ZnBkmD55XLa0Ltd5h62u4G-RdMqIo_O1PJCdlHCumlkg5FO-T9_v-J_b5iIjtijnG5ALNlO6ANuGBRGYuij)
+![](https://lh6.googleusercontent.com/fekJQ0kNGU3V8OJ0mk21e_bJR9y_gkt2Qqd1fo-qOlZcG9mibSxt2ZnBkmD55XLa0Ltd5h62u4G-RdMqIo_O1PJCdlHCumlkg5FO-T9_v-J_b5iIjtijnG5ALNlO6ANuGBRGYuij)
 
 Are these reasons enough to convince you to switch from traditional training methods to adding an in-app guidance layer? We’ll be more than happy to help you!
 
