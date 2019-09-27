@@ -1,4 +1,4 @@
-![Newired on CMS: a new WordPress hero](https://www.newired.com/wp-content/uploads/2019/09/CMS-1198x630.png)
+![](https://www.newired.com/wp-content/uploads/2019/09/CMS-1198x630.png)
 
 _Written by Lucia Manetti_
 
@@ -30,7 +30,7 @@ Contrary to what is said, CMS are not free lunch. Here are some reasons why you 
 
 So, there are many reasons to use a CMS, but this means having trained employees in marketing who are able to manage it. Luckily, it is possible to avoid training sessions using a digital adoption solution like Newired.
 
-![CMS description](https://www.newired.com/wp-content/uploads/2019/09/CMS-1-1024x901.png)
+![cms](https://www.newired.com/wp-content/uploads/2019/09/CMS-1-1024x901.png)
 
 picture by [http://www.techwebdimensions.com/cms.php](http://www.techwebdimensions.com/cms.php)
 
